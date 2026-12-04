@@ -4,23 +4,194 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy - Zodiac Clock</title>
+  <style>
+    :root {
+      --bg-top: #140b2d;
+      --bg-bottom: #26124d;
+      --card-bg: rgba(255, 255, 255, 0.96);
+      --text-main: #1b1530;
+      --text-muted: #554d73;
+      --accent-1: #7c3aed;
+      --accent-2: #ec4899;
+      --accent-3: #f59e0b;
+      --soft-tint: #f5f0ff;
+      --border-tint: #e4d8ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(236, 72, 153, 0.28), transparent 42%),
+        radial-gradient(circle at 85% 10%, rgba(245, 158, 11, 0.22), transparent 38%),
+        radial-gradient(circle at 50% 90%, rgba(124, 58, 237, 0.35), transparent 50%),
+        linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .banner {
+      padding: 32px 32px 28px;
+      color: #ffffff;
+      background: linear-gradient(125deg, var(--accent-1) 0%, var(--accent-2) 60%, var(--accent-3) 100%);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.22);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 0;
+      opacity: 0.95;
+      font-size: 1rem;
+    }
+
+    .content {
+      padding: 28px 32px 36px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .meta-box {
+      background: var(--soft-tint);
+      border: 1px solid var(--border-tint);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-1);
+    }
+
+    .meta-value {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    h2 {
+      margin: 26px 0 10px;
+      padding-left: 12px;
+      font-size: 1.25rem;
+      color: var(--text-main);
+      border-left: 4px solid var(--accent-2);
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--text-muted);
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    li strong {
+      color: var(--text-main);
+    }
+
+    a {
+      color: var(--accent-1);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent-2);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .banner, .content {
+        padding: 22px 20px;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Privacy Policy for Zodiac Clock</h1>
-  <p><strong>Effective Date:</strong> December 4, 2026</p>
-  <p><strong>Developer:</strong> devamanan09</p>
-  <p><strong>Contact:</strong> <a href="mailto:[your-support-email@example.com]">[your-support-email@example.com]</a></p>
+  <main class="container">
+    <header class="banner">
+      <div class="badge">Zodiac Clock</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">How information is handled across astronomy calculations, location selection, and app features.</p>
+    </header>
 
-  <h2>1. Overview</h2>
-  <p>This Privacy Policy explains how <strong>Zodiac Clock</strong> handles data when you use the app.</p>
+    <div class="content">
+      <section class="meta-grid" aria-label="Policy details">
+        <div class="meta-box">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 4, 2026</span>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">devamanan09</span>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label">Contact</span>
+          <span class="meta-value"><a href="mailto:devamanandev@gmail.com">devamanandev@gmail.com</a></span>
+        </div>
+      </section>
 
-  <h2>2. Data Collection &amp; Usage</h2>
-  <ul>
-    <li><strong>Astronomy &amp; clock calculations:</strong> Timezone resolution and zodiac/astronomy calculations run for app features and local preferences.</li>
-    <li><strong>Location &amp; third-party services:</strong> If you select a location or use integrated services such as Google Maps or other third-party SDKs, location inputs, device identifiers, IP address, or diagnostic data may be processed according to those providers' policies.</li>
-  </ul>
+      <h2>1. Overview</h2>
+      <p>This Privacy Policy explains how <strong>Zodiac Clock</strong> handles data when you use the application.</p>
 
-  <h2>3. Data Sharing &amp; Retention</h2>
-  <p>We do not sell personal data. You can clear local data anytime via app settings or uninstall. Contact <a href="mailto:[your-support-email@example.com]">[your-support-email@example.com]</a> for questions or requests.</p>
+      <h2>2. Data Collection &amp; Usage</h2>
+      <ul>
+        <li><strong>Astronomy &amp; clock calculations:</strong> Timezone resolution and zodiac/astronomy calculations run to power app features and store local preferences on your device.</li>
+        <li><strong>Location &amp; third-party services:</strong> If you choose a location or interact with integrated services such as Google Maps or other third-party SDKs, location inputs, device identifiers, IP address, or diagnostic data may be processed in accordance with those providers' policies.</li>
+      </ul>
+
+      <h2>3. Data Sharing &amp; Retention</h2>
+      <p>We do not sell personal data. You can clear local data anytime through app settings or by uninstalling the app. For questions or data requests, contact <a href="mailto:devamanandev@gmail.com">devamanandev@gmail.com</a>.</p>
+    </div>
+  </main>
 </body>
 </html>
